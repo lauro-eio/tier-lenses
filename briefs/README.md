@@ -2,7 +2,9 @@
 
 Authoring only (not published on Vercel).
 
-Use this folder for outlines or excerpts while drafting the reseller executive brief.
+| File | Role |
+| --- | --- |
+| [`gty-m01-showcase-sources.md`](gty-m01-showcase-sources.md) | Editor map for the GTY M01 showcase on the brief |
 
 **SoT (do not fork):**
 
