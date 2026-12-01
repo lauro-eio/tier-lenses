@@ -38,7 +38,7 @@ Published section **See it on one workshop** / **Véalo en un solo taller** uses
 
 1. Draft outline or source notes in `briefs/` if useful.
 2. Edit `site/tier-lenses/` (EN first, then ES).
-3. Keep navigation light: tier jump links, Example · GTY, EN ↔ ES toggle, hub link.
+3. Keep navigation light: sticky chrome + sticky tier nav; one panel at a time (T1–T4 + GTY); EN ↔ ES; hub link.
 4. Preview locally per [`VIEW.md`](VIEW.md).
 5. Commit + push the **tier-lenses** client remote (not catalog preview remotes).
 
