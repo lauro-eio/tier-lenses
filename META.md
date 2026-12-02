@@ -2,10 +2,10 @@
 
 | Field | Value |
 | --- | --- |
-| Channel | `html` → [`site/tier-lenses/`](site/tier-lenses/) |
+| Channel | `html` → [`site/`](site/) |
 | Audience | Content resellers |
-| Locales | `en`, `es` |
-| Status | draft — reseller brief EN + ES + GTY showcase; sticky chrome + one-panel UX |
-| Sources | GL `docs/locks/pedagogy.md`, `specs/schemas/tier_lenses.json` |
+| Locales | `en`, `es` (language-first gate → locale hubs) |
+| Status | draft — full partner catalog: 9 workshops EN/ES, tier brief, sticky one-panel UX |
+| Sources | GL pedagogy, `tier_lenses.json`, codebook, `catalog-es.md`, spine-locks |
 
 No `egregor` or `local` channel for this engagement.
